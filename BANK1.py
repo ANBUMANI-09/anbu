@@ -47,4 +47,5 @@ while True:
         print("thank you! visit again,")
         break
     else:
-        print("invalid choice")
+
+        print("transcation error")
